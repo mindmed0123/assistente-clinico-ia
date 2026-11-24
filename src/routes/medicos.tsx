@@ -3,26 +3,28 @@ import { createFileRoute } from "@tanstack/react-router";
 import { trackViewContent } from "@/lib/pixel";
 import { HeaderMedicos } from "@/components/medicos/HeaderMedicos";
 import { HeroMedicos } from "@/components/medicos/HeroMedicos";
-import { ProvaSocialMedicos } from "@/components/medicos/ProvaSocialMedicos";
-import { VideoDemoMedicos } from "@/components/medicos/VideoDemoMedicos";
-import { ComoFuncionaMedicos } from "@/components/medicos/ComoFuncionaMedicos";
-import { Features } from "@/components/landing/Features";
-import { SecurityMedicos } from "@/components/medicos/SecurityMedicos";
+import { LogoWallMedicos } from "@/components/medicos/LogoWallMedicos";
+import { NumerosMedicos } from "@/components/medicos/NumerosMedicos";
+import { DemoProdutoMedicos } from "@/components/medicos/DemoProdutoMedicos";
+import { FuncionalidadesMedicos } from "@/components/medicos/FuncionalidadesMedicos";
+import { MindChatMedicos } from "@/components/medicos/MindChatMedicos";
+import { EspecialidadesMedicos } from "@/components/medicos/EspecialidadesMedicos";
+import { SimuladorMedicos } from "@/components/medicos/SimuladorMedicos";
+import { DepoimentosMedicos } from "@/components/medicos/DepoimentosMedicos";
 import { ContagemCFM } from "@/components/medicos/ContagemCFM";
+import { SecurityMedicos } from "@/components/medicos/SecurityMedicos";
 import { CustoMedicos } from "@/components/medicos/CustoMedicos";
-import { FundadoresMedicos } from "@/components/medicos/FundadoresMedicos";
 import { PricingMedicos } from "@/components/medicos/PricingMedicos";
-
-import { TrustBar } from "@/components/landing/TrustBar";
-import { ParceriaSBACV } from "@/components/medicos/ParceriaSBACV";
-import { FAQ } from "@/components/landing/FAQ";
+import { BeneficiosInstitucionais } from "@/components/medicos/BeneficiosInstitucionais";
+import { SolucoesInstitucionais } from "@/components/medicos/SolucoesInstitucionais";
+import { FAQMedicos } from "@/components/medicos/FAQMedicos";
 import { FinalCTAMedicos } from "@/components/medicos/FinalCTAMedicos";
 import { FooterMedicos } from "@/components/medicos/FooterMedicos";
 import { StickyCtaMedicos } from "@/components/medicos/StickyCtaMedicos";
 
-const TITLE = "Documentação clínica por IA para médicos | MindMed";
+const TITLE = "MindMed | Inteligência Artificial para Médicos e Documentação Clínica";
 const DESC =
-  "A MindMed transforma o áudio da sua consulta em anamnese, evolução e laudo estruturados. Você revisa e assina. 7 dias de teste, garantia de 30 dias.";
+  "Transforme sua rotina médica com a MindMed. Documentação clínica inteligente, assistência médica por IA e produtividade. Comece gratuitamente, sem cartão de crédito.";
 const OG_IMAGE = "https://mindmed.online/og-medicos.jpg";
 
 export const Route = createFileRoute("/medicos")({
@@ -54,19 +56,21 @@ function MedicosPage() {
     <main className="min-h-screen bg-background text-foreground pb-[124px] md:pb-0">
       <HeaderMedicos />
       <HeroMedicos />
-      <ProvaSocialMedicos />
-      <VideoDemoMedicos />
-      <ComoFuncionaMedicos />
-      <Features />
+      <LogoWallMedicos />
+      <NumerosMedicos />
+      <DemoProdutoMedicos />
+      <FuncionalidadesMedicos />
+      <MindChatMedicos />
+      <EspecialidadesMedicos />
+      <SimuladorMedicos />
+      <DepoimentosMedicos />
       <ContagemCFM />
       <SecurityMedicos />
       <CustoMedicos />
-      <FundadoresMedicos />
       <PricingMedicos />
-
-      <TrustBar />
-      <ParceriaSBACV />
-      <FAQ />
+      <BeneficiosInstitucionais />
+      <SolucoesInstitucionais />
+      <FAQMedicos />
       <FinalCTAMedicos />
       <FooterMedicos />
       <StickyCtaMedicos />

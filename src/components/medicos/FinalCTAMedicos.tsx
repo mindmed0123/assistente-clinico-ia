@@ -14,16 +14,16 @@ export function FinalCTAMedicos() {
               lineHeight: 1.07,
             }}
           >
-            O prontuário de hoje pode estar{" "}
+            Mais tempo para a medicina.{" "}
             <span
               style={{ fontFamily: "var(--font-serif)", fontStyle: "italic", fontWeight: 400 }}
             >
-              pronto hoje.
+              Menos tempo para a burocracia.
             </span>
           </h2>
           <p className="mt-6 text-[16px] md:text-[17px] leading-[1.6]" style={{ color: "rgba(255,255,255,0.65)" }}>
-            7 dias de teste. Nada é cobrado agora. Garantia de 30 dias se você
-            continuar.
+            Descubra uma nova forma de atender, documentar e organizar sua
+            rotina médica.
           </p>
 
           <div className="mt-9 flex justify-center">

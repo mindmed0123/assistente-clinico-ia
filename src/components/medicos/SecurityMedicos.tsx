@@ -21,9 +21,36 @@ const cards = [
   },
 ];
 
+const controles = [
+  {
+    title: "Privacidade",
+    body: "O áudio e o conteúdo clínico pertencem ao médico. A gravação só ocorre mediante as condições de consentimento aplicáveis.",
+  },
+  {
+    title: "Proteção de dados",
+    body: "Criptografia AES-256 em repouso e TLS 1.3 em trânsito, do envio à exportação.",
+  },
+  {
+    title: "LGPD",
+    body: "Arquitetura desenhada sobre a LGPD: minimização, isolamento por usuário e dados hospedados no Brasil.",
+  },
+  {
+    title: "Controle de acesso",
+    body: "Cada usuário enxerga apenas os próprios atendimentos e documentos, com trilha de auditoria de cada acesso.",
+  },
+  {
+    title: "Rastreabilidade",
+    body: "Cada geração e cada alteração ficam registradas com data, hora e autor.",
+  },
+  {
+    title: "Autonomia médica",
+    body: "Nenhum documento sai sem a sua revisão e assinatura. A tecnologia apoia; a decisão é sempre sua.",
+  },
+];
+
 export function SecurityMedicos() {
   return (
-    <section className="py-[56px] md:py-[130px] bg-white">
+    <section id="seguranca" className="py-[56px] md:py-[130px] bg-white">
       <div className="container-inner">
         <div className="max-w-[900px]">
           <div className="eyebrow">Conformidade · CFM 2.454/2026</div>
@@ -50,7 +77,6 @@ export function SecurityMedicos() {
             transparência. A MindMed foi construída em torno desses três pontos,
             não adaptada a eles depois.
           </p>
-
         </div>
 
         <div className="mt-9 md:mt-14 grid sm:grid-cols-2 gap-4 md:gap-5">
@@ -75,6 +101,49 @@ export function SecurityMedicos() {
           Se um dia você precisar demonstrar como a IA foi usada em um
           atendimento, o registro está lá.
         </p>
+
+        {/* Bloco institucional de segurança */}
+        <div className="mt-16 md:mt-24 max-w-[900px]">
+          <div className="eyebrow">Segurança e privacidade</div>
+          <h3
+            className="mt-6 text-ink"
+            style={{
+              fontSize: "clamp(28px, 4.6vw, 52px)",
+              fontWeight: 500,
+              letterSpacing: "-0.032em",
+              lineHeight: 1.07,
+            }}
+          >
+            A tecnologia apoia. <em>O médico decide.</em>
+          </h3>
+          <p className="lede mt-5 max-w-[720px]">
+            Os controles abaixo são os que a plataforma aplica hoje — não
+            planos, não certificações. Não prometemos precisão absoluta nem
+            ausência de erros: prometemos registro, revisão e transparência.
+          </p>
+        </div>
+
+        <div className="mt-8 md:mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+          {controles.map((c) => (
+            <div
+              key={c.title}
+              className="rounded-2xl p-6"
+              style={{ border: "1px solid var(--border)", background: "var(--surface)" }}
+            >
+              <h4 className="h3 text-ink">{c.title}</h4>
+              <p className="mt-2 text-[14px] leading-[1.6] text-muted-foreground">{c.body}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13.5px]">
+          <a href="/termos" className="font-medium" style={{ color: "var(--primary)" }}>
+            Termos de uso
+          </a>
+          <a href="/privacidade" className="font-medium" style={{ color: "var(--primary)" }}>
+            Política de privacidade
+          </a>
+        </div>
       </div>
     </section>
   );

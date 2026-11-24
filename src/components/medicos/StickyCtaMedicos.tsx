@@ -27,14 +27,14 @@ export function StickyCtaMedicos() {
       aria-hidden={!visible}
     >
       <CtaButton
-        path="/medicos/teste-gratis"
-        plan="mindmed_pro"
+        path="/cadastro"
+        plan="mindmed_free"
         className="btn-primary w-full min-h-[52px] text-[15px]"
       >
         {CTA_LABEL}
       </CtaButton>
       <p className="mt-2 text-center text-[11.5px] leading-[1.4] text-muted-foreground">
-        Nada é cobrado hoje · Cancele em dois cliques
+        Gratuito. Sem cartão de crédito · Cancele em dois cliques
       </p>
     </div>
   );

@@ -1,8 +1,8 @@
 import { CtaButton } from "@/components/CtaButton";
 
-export const CTA_LABEL = "Começar meus 7 dias de teste";
+export const CTA_LABEL = "Começar gratuitamente";
 export const CTA_MICRO =
-  "Nada é cobrado hoje · Garantia de 30 dias · Cancele em dois cliques";
+  "Gratuito. Sem cartão de crédito · Garantia de 30 dias · Cancele em dois cliques";
 
 type Props = {
   plan?: string;
@@ -14,7 +14,7 @@ type Props = {
 
 /** CTA único da /medicos — sempre via CtaButton (atribuição preservada). */
 export function CtaMedicos({
-  plan = "mindmed_pro",
+  plan = "mindmed_free",
   className = "btn-primary",
   align = "left",
   microTone = "light",
@@ -27,7 +27,7 @@ export function CtaMedicos({
       }`}
     >
       <CtaButton
-        path="/medicos/teste-gratis"
+        path="/cadastro"
         plan={plan}
         className={`${className} w-full sm:w-auto min-h-[52px] text-[15px] px-6`}
         style={full ? { width: "100%" } : undefined}

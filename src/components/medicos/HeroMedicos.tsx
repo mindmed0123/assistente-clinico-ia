@@ -20,17 +20,23 @@ export function HeroMedicos() {
           <div className="eyebrow fade-up">Documentação clínica · MindMed</div>
 
           <h1 className="display mt-6 text-ink fade-up" style={{ animationDelay: ".05s" }}>
-            Você termina a consulta. <em>O prontuário já está escrito.</em>
+            Você cuida do paciente. <em>A MindMed cuida da documentação.</em>
           </h1>
 
           <p className="lede mt-6 max-w-[660px] fade-up" style={{ animationDelay: ".12s" }}>
-            A MindMed transforma o áudio do seu atendimento em anamnese, evolução
-            e laudo estruturados. Você revisa, ajusta e assina — em minutos, não
-            à noite.
+            Transforme suas consultas em documentação clínica estruturada,
+            simplifique sua rotina e tenha um assistente inteligente ao seu lado
+            durante toda a jornada médica.
           </p>
 
-          <div className="mt-9 fade-up" style={{ animationDelay: ".18s" }}>
+          <div
+            className="mt-9 flex flex-col sm:flex-row sm:items-center gap-3 fade-up"
+            style={{ animationDelay: ".18s" }}
+          >
             <CtaMedicos />
+            <a href="#produto" className="btn-outline min-h-[52px] text-[15px] px-6">
+              Ver como funciona
+            </a>
           </div>
 
           <div

@@ -29,7 +29,8 @@ export function ComoFuncionaMedicos() {
         <div className="max-w-[760px]">
           <div className="eyebrow">Como funciona</div>
           <h2 className="h2 mt-4 text-ink">
-            Três passos. <em>Nenhum deles é digitar.</em>
+            Da consulta ao documento.{" "}
+            <em>Nenhum dos passos é digitar.</em>
           </h2>
         </div>
 
