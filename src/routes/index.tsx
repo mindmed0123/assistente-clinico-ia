@@ -14,7 +14,7 @@ import { Security } from "@/components/landing/Security";
 import { Scale } from "@/components/landing/Scale";
 import { UseCases } from "@/components/landing/UseCases";
 import { Institutions } from "@/components/landing/Institutions";
-import { Pricing } from "@/components/landing/Pricing";
+import { PricingMedicos } from "@/components/medicos/PricingMedicos";
 import { FinalCTA } from "@/components/landing/FinalCTA";
 import { Footer } from "@/components/landing/Footer";
 
@@ -61,7 +61,7 @@ function Index() {
       <Hero />
       <SocialProof />
       <Impact />
-      <Pricing />
+      <PricingMedicos />
       <TrustBar />
       <Problem />
       <MarketData />

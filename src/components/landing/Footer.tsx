@@ -51,7 +51,13 @@ export function Footer() {
                   {c.links.map((l) => (
                     <li key={l}>
                       <a
-                        href="#"
+                        href={
+                          l === "Termos de uso"
+                            ? "https://acesso.mindmed.online/termos"
+                            : l === "Política de privacidade"
+                              ? "https://acesso.mindmed.online/privacidade"
+                              : "#"
+                        }
                         className="text-[14px] text-ink/80 hover:text-ink transition-colors"
                       >
                         {l}

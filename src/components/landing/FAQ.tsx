@@ -8,7 +8,7 @@ const faqs = [
   },
   {
     q: "Funciona na minha especialidade?",
-    a: "Sim. Os templates são configuráveis e a MindMed se ajusta ao formato que você já usa. Se o seu modelo de laudo for muito específico, a gente monta ele com você no primeiro dia de teste.",
+    a: "Sim. Os templates são configuráveis e a MindMed se ajusta ao formato que você já usa. Se o seu modelo de laudo for muito específico, a gente monta ele com você no primeiro dia de uso.",
   },
   {
     q: "E se a IA escrever alguma coisa errada?",
@@ -23,12 +23,12 @@ const faqs = [
     a: "Criptografia AES-256 em repouso e TLS 1.3 em trânsito, isolamento por usuário, hospedagem no Brasil e trilha de auditoria imutável de cada acesso. Arquitetura desenhada segundo a LGPD.",
   },
   {
-    q: "Por que vocês pedem cartão se o teste é grátis?",
-    a: "Para o acesso não ser interrompido no oitavo dia, no meio de um atendimento. Nada é cobrado durante os 7 dias, e você cancela em dois cliques dentro da plataforma. Se cancelar antes do fim do teste, não há cobrança nenhuma.",
+    q: "Preciso de cartão de crédito para começar?",
+    a: "Não. O MindMed Free é gratuito e não pede cartão: você tem 5 consultas por mês para usar no dia a dia. Quando quiser mais, assina o Pro a qualquer momento.",
   },
   {
     q: "Como funciona a garantia de 30 dias?",
-    a: "Se você continuar depois do teste e, na primeira cobrança, achar que não valeu, responda o e-mail da cobrança. Devolvemos 100% do valor. Sem formulário e sem pergunta.",
+    a: "Se você assinar o Pro e, na primeira cobrança, achar que não valeu, responda o e-mail da cobrança. Devolvemos 100% do valor. Sem formulário e sem pergunta.",
   },
   {
     q: "Como faço para cancelar?",

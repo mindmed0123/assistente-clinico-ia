@@ -16,10 +16,10 @@ export function FooterMedicos() {
           </div>
 
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-muted-foreground">
-            <a href="/termos" className="hover:text-ink transition-colors">
+            <a href="https://acesso.mindmed.online/termos" className="hover:text-ink transition-colors">
               Termos de uso
             </a>
-            <a href="/privacidade" className="hover:text-ink transition-colors">
+            <a href="https://acesso.mindmed.online/privacidade" className="hover:text-ink transition-colors">
               Política de privacidade
             </a>
             <span>Resolução CFM 2.454/2026</span>

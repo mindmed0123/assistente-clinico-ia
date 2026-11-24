@@ -137,10 +137,10 @@ export function SecurityMedicos() {
         </div>
 
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13.5px]">
-          <a href="/termos" className="font-medium" style={{ color: "var(--primary)" }}>
+          <a href="https://acesso.mindmed.online/termos" className="font-medium" style={{ color: "var(--primary)" }}>
             Termos de uso
           </a>
-          <a href="/privacidade" className="font-medium" style={{ color: "var(--primary)" }}>
+          <a href="https://acesso.mindmed.online/privacidade" className="font-medium" style={{ color: "var(--primary)" }}>
             Política de privacidade
           </a>
         </div>
