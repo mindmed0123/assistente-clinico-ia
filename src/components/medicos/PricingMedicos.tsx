@@ -9,7 +9,7 @@ import {
 type Modalidade = "mensal" | "anual";
 
 const freeFeatures = [
-  "5 consultas gratuitas por mês",
+  "5 consultas gratuitas",
   "Documentação clínica inteligente",
   "Acesso limitado ao MindChat",
   "Cadastro sem cartão de crédito",
@@ -39,7 +39,7 @@ const tabela: {
   pro: string | boolean;
   business: string | boolean;
 }[] = [
-  { label: "Consultas por mês", free: "5", pro: "Sem limite", business: "Por contrato" },
+  { label: "Consultas", free: "5 no total", pro: "Sem limite", business: "Por contrato" },
   { label: "Solicitações ao MindChat", free: "10", pro: "Sem limite", business: "Por contrato" },
   { label: "Documentação clínica por áudio", free: true, pro: true, business: true },
   { label: "Modelos personalizados", free: false, pro: true, business: true },
@@ -61,8 +61,9 @@ function Célula({ v }: { v: string | boolean }) {
 }
 
 /** Planos: Free / Pro (mensal ou anual) / Business.
- *  Valores: mensal R$ 299; anual R$ 2.388 (equivale a R$ 199/mês,
- *  economia de R$ 1.200). A cobrança anual é integral, em uma vez. */
+ *  Valores: mensal R$ 299; anual R$ 2.990 (equivale a R$ 249,17/mês,
+ *  2 meses grátis, economia de R$ 598).
+ *  Free: 5 consultas no total por conta, sem renovação. A cobrança anual é integral, em uma vez. */
 export function PricingMedicos() {
   const [modalidade, setModalidade] = useState<Modalidade>("anual");
   const anual = modalidade === "anual";
@@ -97,7 +98,7 @@ export function PricingMedicos() {
               color: anual ? "#fff" : "var(--ink-3)",
             }}
           >
-            Anual — economize 33%
+            Anual — 2 meses grátis
           </button>
         </div>
 
@@ -116,6 +117,9 @@ export function PricingMedicos() {
               </span>
               <span className="text-[14px] text-muted-foreground">/mês</span>
             </div>
+            <p className="mt-2 text-[13.5px] font-semibold text-ink-3">
+              Sem renovação — são 5 por conta
+            </p>
             <p className="mt-3 text-[14px] leading-[1.6] text-muted-foreground">
               Para experimentar sem pagar nada e sem cartão.
             </p>
@@ -166,17 +170,17 @@ export function PricingMedicos() {
               <>
                 <div className="mt-4 flex items-baseline gap-1.5">
                   <span className="text-[36px] md:text-[42px] font-semibold tracking-[-0.04em] leading-none" style={{ color: "#fff" }}>
-                    R$ 199
+                    R$ 249,17
                   </span>
                   <span className="text-[14px]" style={{ color: "rgba(255,255,255,0.6)" }}>
                     /mês equivalente
                   </span>
                 </div>
                 <p className="mt-2 text-[13.5px]" style={{ color: "rgba(255,255,255,0.6)" }}>
-                  R$ 2.388 cobrados anualmente, em uma única vez
+                  R$ 2.990 cobrados anualmente, em uma única vez
                 </p>
                 <p className="mt-1 text-[13.5px] font-semibold" style={{ color: "#7FA9F0" }}>
-                  Economize R$ 1.200 por ano
+                  2 meses grátis
                 </p>
               </>
             ) : (
@@ -313,8 +317,8 @@ export function PricingMedicos() {
         </div>
 
         <p className="mt-6 text-[13px] leading-[1.65] text-muted-foreground max-w-[760px]">
-          No plano anual, o valor de R$ 199 é o equivalente mensal: a cobrança é
-          de R$ 2.388, em uma vez, com renovação anual conforme as condições
+          No plano anual, o valor de R$ 249,17 é o equivalente mensal: a cobrança é
+          de R$ 2.990, em uma vez, com renovação anual conforme as condições
           apresentadas no checkout. A garantia de 30 dias vale para a primeira
           cobrança: se você achar que não valeu, devolvemos 100% do valor — sem
           formulário e sem pergunta.

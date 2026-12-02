@@ -8,7 +8,7 @@ const products = [
   {
     code: "MM · Care",
     name: "Telemedicina Integrada",
-    desc: "Atendimento remoto seguro, em conformidade com a Resolução CFM 2.314/2022, integrado à documentação clínica.",
+    desc: "",
     tag: "Disponível",
   },
   {

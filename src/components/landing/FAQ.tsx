@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Preciso de cartão de crédito para começar?",
-    a: "Não. O MindMed Free é gratuito e não pede cartão: você tem 5 consultas por mês para usar no dia a dia. Quando quiser mais, assina o Pro a qualquer momento.",
+    a: "Não. O MindMed Free é gratuito e não pede cartão: você tem 5 consultas gratuitas, no total, sem renovação. Quando quiser mais, assina o Pro a qualquer momento.",
   },
   {
     q: "Como funciona a garantia de 30 dias?",

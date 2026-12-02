@@ -15,7 +15,7 @@ const cols = [
   },
   {
     title: "Conformidade",
-    links: ["LGPD", "CFM 2.314/2022", "Política de privacidade", "Termos de uso"],
+    links: ["LGPD", "CFM 2.454/2026", "Política de privacidade", "Termos de uso"],
   },
 ];
 

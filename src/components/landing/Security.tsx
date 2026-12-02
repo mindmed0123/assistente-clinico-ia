@@ -22,7 +22,7 @@ const pillars = [
   {
     code: "05",
     title: "Conformidade regulatória",
-    body: "Aderência a LGPD, Resolução CFM 2.314/2022 e diretrizes ANS. Pronta para HIPAA e ISO 27001 em operações internacionais.",
+    body: "Aderência à LGPD e à Resolução CFM 2.454/2026. Pronta para HIPAA e ISO 27001 em operações internacionais.",
   },
   {
     code: "06",
@@ -33,7 +33,7 @@ const pillars = [
 
 const compliances = [
   "LGPD",
-  "CFM 2.314/2022",
+  "CFM 2.454/2026",
   "ISO 27001 (em adequação)",
   "HIPAA Ready",
   "ANS",

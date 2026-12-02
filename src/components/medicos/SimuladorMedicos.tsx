@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { CtaButton } from "@/components/CtaButton";
+import { PRO_ANUAL, brl, custoPorConsulta } from "./precos";
 
-const PRECO_ANUAL = 2388;
 const JORNADA_H = 8;
 
 function fmt(n: number, casas = 0) {
@@ -56,7 +56,7 @@ export function SimuladorMedicos() {
   const horasMes = (consultas * dias * minutos) / 60;
   const horasAno = horasMes * 12;
   const jornadas = horasMes / JORNADA_H;
-  const custoConsulta = consultasMes > 0 ? PRECO_ANUAL / 12 / consultasMes : 0;
+  const custoConsulta = custoPorConsulta(consultasMes);
 
   const resultados = [
     { valor: `${fmt(horasMes)} h`, label: "horas por mês que hoje vão para digitação" },
@@ -113,7 +113,7 @@ export function SimuladorMedicos() {
 
             <p className="text-[12px] leading-[1.6] text-muted-foreground">
               Os resultados partem das fórmulas: horas/mês = consultas × dias ×
-              minutos ÷ 60; custo/consulta = R$ 2.388 ÷ 12 ÷ consultas do mês.
+              minutos ÷ 60; custo/consulta = R$ {brl(PRO_ANUAL, 0)} ÷ 12 ÷ consultas do mês.
             </p>
           </div>
 

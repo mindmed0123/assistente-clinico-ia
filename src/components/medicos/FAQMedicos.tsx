@@ -13,15 +13,15 @@ const faqs = [
   },
   {
     q: "Preciso cadastrar um cartão para utilizar o Free?",
-    a: "Não. O MindMed Free é gratuito de verdade: o cadastro não pede cartão de crédito, não gera cobrança de R$ 0 e não vira assinatura paga sozinha. Você usa as cinco consultas do mês e decide se quer assinar o Pro.",
+    a: "Não. O MindMed Free é gratuito de verdade: o cadastro não pede cartão de crédito, não gera cobrança de R$ 0 e não vira assinatura paga sozinha. Você usa as cinco consultas gratuitas e decide se quer assinar o Pro.",
   },
   {
     q: "Quantas consultas gratuitas posso realizar?",
-    a: "Cinco por mês, com franquia renovada a cada ciclo mensal. Consultas não utilizadas não acumulam. O limite é controlado na plataforma, e você pode consultar seu saldo disponível no painel.",
+    a: "Cinco, no total. Elas não renovam a cada mês: são cinco consultas por conta, sem prazo para usar e sem cartão de crédito. Depois delas você escolhe um plano — e os documentos que você já gerou continuam acessíveis, sempre.",
   },
   {
     q: "O que acontece quando atinjo meu limite?",
-    a: "Nada é interrompido ou perdido: consultas em andamento continuam, gravações não são apagadas e os documentos já gerados seguem acessíveis e exportáveis. Só o início de novas consultas fica bloqueado até a renovação — ou até você assinar o Pro, que não tem limite.",
+    a: "Nada é interrompido ou perdido: consultas em andamento continuam, gravações não são apagadas e os documentos já gerados seguem acessíveis e exportáveis. Só o início de novas consultas fica bloqueado até você assinar o Pro, que não tem limite.",
   },
   {
     q: "Quais especialidades podem utilizar a MindMed?",
@@ -29,11 +29,11 @@ const faqs = [
   },
   {
     q: "Qual é a diferença entre Free e Pro?",
-    a: "O Free entrega a documentação clínica inteligente com 5 consultas e 10 solicitações ao MindChat por mês. O Pro libera o uso sem limites, os modelos personalizados, a telemedicina, o receituário completo e o suporte prioritário.",
+    a: "O Free entrega a documentação clínica inteligente com 5 consultas gratuitas no total, sem renovação, e 10 solicitações ao MindChat por mês. O Pro libera o uso sem limites, os modelos personalizados, a telemedicina, o receituário completo e o suporte prioritário.",
   },
   {
     q: "Como funciona o plano anual?",
-    a: "São R$ 2.388 por ano, cobrados integralmente em uma vez — o equivalente a R$ 199 por mês, com economia de R$ 1.200 em relação a doze mensalidades de R$ 299. A renovação anual segue as condições apresentadas no checkout.",
+    a: "São R$ 2.990 por ano, cobrados integralmente em uma vez — o equivalente a R$ 249,17 por mês, dois meses grátis em relação a doze mensalidades de R$ 299. A renovação anual segue as condições apresentadas no checkout.",
   },
   {
     q: "Como utilizo meu cupom institucional?",

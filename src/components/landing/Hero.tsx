@@ -214,7 +214,7 @@ function Dashboard() {
           <ul className="mt-3 space-y-2.5">
             {[
               { i: ShieldCheck, l: "LGPD · trilha íntegra", v: "OK" },
-              { i: FileCheck2, l: "CFM 2.314/2022", v: "OK" },
+              { i: FileCheck2, l: "CFM 2.454/2026", v: "OK" },
               { i: Activity, l: "ISO 27001 · em adequação", v: "92%" },
               { i: TrendingUp, l: "Auditoria contínua", v: "Ativa" },
             ].map((row) => (
@@ -322,7 +322,7 @@ export function Hero() {
         >
           {[
             { k: "Uptime SLA", v: "99.95%" },
-            { k: "Conformidade", v: "LGPD · CFM 2.314" },
+            { k: "Conformidade", v: "LGPD · CFM 2.454" },
             { k: "Criptografia", v: "AES-256 / TLS 1.3" },
             { k: "Residência", v: "Multi-região BR" },
           ].map((s) => (
